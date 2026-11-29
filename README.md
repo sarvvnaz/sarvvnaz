@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I’m Sarvenaz 👋</h1>
 
 <p align="center">
-  <strong>Computer Engineering graduate · University of Tehran</strong><br>
-  Human–computer interaction · Interactive systems · Human-centered AI
+  <strong>BSc. Computer Engineering · University of Tehran</strong><br>
+  Human–computer interaction · Interactive systems · Human-centered AI · Operating Systems
 </p>
 
 <p align="center">
