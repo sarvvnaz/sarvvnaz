@@ -51,7 +51,8 @@ I compared both approaches with published FIFO and LPP baselines. I also tested 
 ### AirMouse · Using a phone as a mouse
 
 My team built AirMouse for a cyber-physical systems course at the University of Tehran. The prototype turns phone motion into cursor movement, clicks, and scrolling. It combines readings from the phone’s motion sensors and sends input over UDP to a Python receiver. I used Perfetto to examine its performance during a run.
-[![Redevelopment and Report](https://img.shields.io/badge/Simulator_%26_case_study-6D4AAF?style=flat-square&logo=github&logoColor=white)](https://github.com/sarvvnaz/AirMouse)
+
+[![Redevelopment and report](https://img.shields.io/badge/Redevelopment_%26_report-6D4AAF?style=flat-square&logo=github&logoColor=white)](https://github.com/sarvvnaz/AirMouse)
 
 ### Motion input for people with hand tremors
 
