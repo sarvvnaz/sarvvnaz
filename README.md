@@ -1,65 +1,53 @@
-# Hi, I'm Sarvenaz!
+<h1 align="center">Hi, I’m Sarvenaz 👋</h1>
 
-I'm a Computer Engineering graduate from the University of Tehran, interested in HCI, interactive systems, and human-centered AI.
+<p align="center">
+  <strong>BSc Computer Engineering · University of Tehran</strong><br>
+  Human–computer interaction · Interactive systems · Human-centered AI
+</p>
 
-I enjoy working on projects that bring together software engineering and an understanding of how people interact with technology. Recently, I've been exploring AI-supported learning and alternative ways of interacting with computers.
+<p align="center">
+  <a href="https://www.linkedin.com/in/sarvenaz-salehi-601334285/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:salehisarvenaz@gmail.com">Email</a>
+</p>
 
-Outside of tech, I'm into music, digital painting, and 3D design.
+I’ve worked on AI-supported reading tools, motion-based input, and real-time systems. Outside of tech, I enjoy music, digital painting, and 3D design.
 
-## Projects
+---
 
-### MoirAI — Future-Self Interventions for Learning
+## 🔬 Research & thesis
 
-MoirAI started as an HCI research project investigating whether reminders based on episodic future thinking could help students return to studying after getting distracted.
+### MoirAI · Future-self reminders for studying
 
-I developed two versions:
+MoirAI started as an HCI research project on whether personalized reminders could help students get back to studying after a distraction. I built two versions:
 
-**[MoirAI Reactive](https://github.com/sarvvnaz/MoirAI-reactive)** — The research version, designed to compare personalized future-self reminders with generic reminders. It includes a guided EFT chatbot, reactive distraction detection, experimental group assignment, and behavioural event tracking.
+| Version | What it does |
+| --- | --- |
+| **[MoirAI Reactive](https://github.com/sarvvnaz/MoirAI-reactive)** | A research prototype that compares reminders based on a guided future-thinking exercise with generic reminders and records how students respond. |
+| **[MoirAI Product](https://github.com/sarvvnaz/MoirAI-product)** | A reading companion where readers can bring their own PDFs, choose a personal goal, and use the tool in Persian or English. Browser reminders are optional. |
 
-**[MoirAI Product](https://github.com/sarvvnaz/MoirAI-product)** — An extension of the research prototype into a more flexible reading companion. It supports different personal goals, Persian and English interfaces, user-selected PDFs, and optional browser reminders.
+### ARLP · Adaptive Request-Level Locking Protocol
 
-**Technologies:** Flutter, Python, FastAPI, SQLAlchemy, Chrome Extensions, LLM APIs.
+For my undergraduate thesis, I built a Python simulator for real-time tasks that share resources. My first version chose one way to wait for a lock before the simulation started. In ARLP, I moved that choice to runtime so each blocked request could spin or suspend based on the state of the lock and its queue.
 
-### AirMouse — Smartphone Motion as Laptop Input
-**Python · Sensor Fusion · UDP · PyAutoGUI**
+I compared the two versions with published FIFO and LPP baselines and tested how running whole tasks on edge servers affected placement and deadline results.
 
-Group project from University of Tehran's cyber physical systems course.
-A prototype that lets you control a laptop cursor using your phone's movement.
+[Thesis simulator and case study →](https://github.com/sarvvnaz/ARLP)
 
-It combines data from the phone's accelerometer, gyroscope, and magnetometer to estimate orientation, then sends commands over UDP to a Python receiver. The system supports cursor movement, clicking, and scrolling.
+## 📱 Interaction prototypes
 
-I also used Perfetto to analyze its performance.
+**AirMouse**  
+My team built a prototype that lets you move your phone to control a laptop cursor, click, and scroll. It combines readings from the phone’s motion sensors and sends input over UDP to a Python receiver. I used Perfetto to examine its performance during a run.
 
-[GitHub Repository]() · [Demo]()
+**Motion input for people with hand tremors** · *In progress*  
+I’m exploring calibration and filtering to make motion-based cursor control steadier while keeping it responsive to intentional movement.
 
-### IMU-Based Mouse Interaction for People with Hand Tremors
-**IMU Sensors · Signal Processing · HCI**
+## 🛠 Tools I use
 
-An ongoing independent project exploring how motion-based computer interaction could be made more accessible for people with hand tremors.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-007D72?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-C7472B?style=flat-square&logo=git&logoColor=white)
 
-I'm investigating motion calibration and filtering techniques to separate intentional hand movements from tremor-related noise, with the goal of improving cursor stability.
-
-[GitHub Repository]()
-
-### ARLP — Adaptive Resource-Management Protocol
-**Python · Simulation · Systems Optimization**
-
-My undergraduate thesis at the University of Tehran's Computer Networking Laboratory.
-
-ARLP is a resource-management protocol that dynamically switches between busy-waiting and processor suspension depending on system contention and switching overhead.
-
-I developed Python simulations and benchmarked the protocol against existing approaches to evaluate its performance.
-
-[GitHub Repository](https://github.com/sarvvnaz/ARLP) 
-
-
-## Technical Skills
-
-- **Programming:** Python, JavaScript, Java, Dart
-- **AI & Computer Vision:** PyTorch, OpenCV, LangChain
-- **Web & Mobile:** React, Flutter, FastAPI
-- **Other:** Linux, Git, Figma, sensor fusion, simulation and benchmarking
-
-## Links
-
-[LinkedIn](https://www.linkedin.com/in/sarvenaz-salehi-601334285/) · [Email](mailto:salehisarvenaz@gmail.com)
+I also work with Java, JavaScript, Dart, PyTorch, OpenCV, LangChain, Linux, and Figma.
