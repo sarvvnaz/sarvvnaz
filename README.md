@@ -22,7 +22,7 @@ I developed two versions:
 
 ### AirMouse — Smartphone Motion as Laptop Input
 **Python · Sensor Fusion · UDP · PyAutoGUI**
-Group project from University of Tehran's cyber physical systems course.
+- Group project from University of Tehran's cyber physical systems course.
 A prototype that lets you control a laptop cursor using your phone's movement.
 
 It combines data from the phone's accelerometer, gyroscope, and magnetometer to estimate orientation, then sends commands over UDP to a Python receiver. The system supports cursor movement, clicking, and scrolling.
