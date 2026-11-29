@@ -50,7 +50,7 @@ ARLP is a resource-management protocol that dynamically switches between busy-wa
 
 I developed Python simulations and benchmarked the protocol against existing approaches to evaluate its performance.
 
-[GitHub Repository]() · [Project Report]()
+[GitHub Repository](https://github.com/sarvvnaz/ARLP) 
 
 
 ## Technical Skills
