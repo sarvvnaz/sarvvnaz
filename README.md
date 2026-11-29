@@ -26,11 +26,11 @@ During my internship at TELAB, I built MoirAI to study whether a reminder based 
 
 The project uses **episodic future thinking (EFT)**. A chatbot helps students imagine a specific future experience connected to a personal goal. When the browser extension detects a distraction, MoirAI can remind the student of that experience and prompt them to return to their reading.
 
-- **Reactive** is the research version. I built the guided EFT chatbot, distraction detection, participant group assignment, and event logging so we could compare personalized future-self reminders with generic reminders.
-- **Product** is a reading companion built from the research prototype. Readers can bring their own PDFs, set personal goals, use the interface in Persian or English, and enable browser reminders.
+- [![Research prototype](https://img.shields.io/badge/Research_prototype-6D4AAF?style=flat-square&logo=github&logoColor=white)](https://github.com/sarvvnaz/MoirAI-reactive)
+ is the research version. I built the guided EFT chatbot, distraction detection, participant group assignment, and event logging so we could compare personalized future-self reminders with generic reminders.
+- [![Reading companion](https://img.shields.io/badge/Reading_companion-6D4AAF?style=flat-square&logo=github&logoColor=white)](https://github.com/sarvvnaz/MoirAI-product)
+ is a reading companion built from the research prototype. Readers can bring their own PDFs, set personal goals, use the interface in Persian or English, and enable browser reminders.
 
-[![Research prototype](https://img.shields.io/badge/Research_prototype-6D4AAF?style=flat-square&logo=github&logoColor=white)](https://github.com/sarvvnaz/MoirAI-reactive)
-[![Reading companion](https://img.shields.io/badge/Reading_companion-6D4AAF?style=flat-square&logo=github&logoColor=white)](https://github.com/sarvvnaz/MoirAI-product)
 
 *Flutter · Python · FastAPI · SQLAlchemy · Chrome Extensions · LLM APIs*
 
