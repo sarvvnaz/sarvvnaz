@@ -35,6 +35,8 @@ The project uses **episodic future thinking (EFT)**. A chatbot helps students im
 *Flutter · Python · FastAPI · SQLAlchemy · Chrome Extensions · LLM APIs*
 
 ### ARLP · Adaptive Request-Level Locking Protocol
+*Thesis · Computer Networking Lab, University of Tehran*
+
 
 For my undergraduate thesis, I built a Python simulator for real-time tasks that share resources. My first version picked one waiting mode before each run. With ARLP, I moved that decision to runtime, so each blocked request could spin or suspend based on the state of the lock and its queue.
 
